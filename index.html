@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+</head>
+<body>
+    <h1>Tabelas de Qualidade</h1>
+        <!--Tabela Simples-->
+        <table border="1">
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Cidade</th>
+            </tr>
+            <tr>
+                <td>Neymar Jr</td>
+                <td>34</td>
+                <td>São Paulo</td>
+            </tr>
+        </table> 
+    <h2>Outras Tabelas</h2>
+        <!--Tabela com Células Mescladas-->
+        <table border="1">
+            <tr>
+                <td colspan="2">Linha 1, coluna 1 e 2</td>
+                <!--<td> Linha 1, Célula 2</td>-->
+                <td rowspan="2">Coluna 3, linhas 1 e 2</td>
+            </tr>
+            <tr>
+                <td>Linha 2, célula 1</td>
+                <td>Linha 2, célula 2</td>
+                <!-- <td> Linha 2, Célula 3</td>-->
+            </tr>
+            <tr>
+                <td>Linha 3, célula 1</td>
+                <td>Linha 3, célula 2</td>
+                <td>Linha 3, célula 3</td>
+            </tr>
+        </table> 
+    <h2> Tabela com Acessibilidade</h2>
+        <table border="1" summary="Tabela de preços de refrigerantes">
+            <caption>
+                Preços em reais de Coca-Cola e Guaraná.
+            </caption>
+            <tr>
+                <td></td>
+                <th>Coca-Cola</th>
+                <th>Guaraná</th>
+            </tr>
+            <tr>
+                <th>2L</th>
+                <td>R$ 11,99</td>
+                <td>R$ 10,99</td>
+            </tr>
+            <tr>
+                <th>1L</th>
+                <td>R$ 7,99</td>
+                <td>R$ 6,99</td>
+            </tr>
+            <tr>
+                <th>500ml</th>
+                <td>R$ 5,99</td>
+                <td>R$ 4,99</td>
+            </tr>
+            <tr>
+                <th>350ml</th>
+                <td>R$ 3,99</td>
+                <td>R$ 2,99</td>
+            </tr>
+        </table>     
+</body>
+</html>
